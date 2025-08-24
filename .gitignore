@@ -1,0 +1,26 @@
+# Virtual environment directories
+venv/
+.venv/
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+# You can add any personal test notebooks here that you don't want to upload
+# For example:
+# my_personal_tests.ipynb
+
+# Heavy or sensitive data files
+# If your 'raw' data folder is very large, you can ignore it
+Data/raw/
+
+# Python cache and configuration files
+__pycache__/
+*.pyc
+
+# Operating system or IDE-specific files
+.DS_Store # macOS
+.vscode/  # If you use Visual Studio Code
+.idea/    # If you use PyCharm
+
+# Output files (exported)
+# Ignore any experimental HTMLs, but keep the main dashboard
+!Data/processed/eu_renewables_dashboard.html
